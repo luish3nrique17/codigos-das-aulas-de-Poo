@@ -20,7 +20,7 @@ public class Livro {
         this(isbn, titulo, autor, 0.0);
     }
 
-    // Método de negócio adicional
+    // Mét0do de negócio adicional
     public void aplicarDesconto(double porcentagem) {
         if (porcentagem > 0 && porcentagem <= 100) {
             this.preco -= this.preco * (porcentagem / 100.0);
